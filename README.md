@@ -1,62 +1,87 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,100:2575fc&height=200&section=header&text=Hi,%20I'm%20Sajal%20Chandaiya&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20%7C%20Flutter%20%7C%20IoT%20Developer&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0a2e1a,100:000000&height=220&section=header&text=SAJAL%20CHANDAIYA&fontSize=50&fontColor=39FF14&animation=twinkling&fontAlignY=36&desc=%2F%2F%20Flutter%20%C2%B7%20React%20%C2%B7%20IoT%20Developer&descAlignY=58&descSize=18" width="100%"/>
 
 <p align="center">
-  <a href="https://github.com/sajalchandaiya">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2575FC&center=true&vCenter=true&width=600&lines=Building+cross-platform+apps+with+Flutter;Crafting+websites+with+React+%26+TypeScript;Connecting+hardware+with+MQTT+%26+IoT;Backends+in+Django+%26+Node.js" alt="Typing SVG" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=900&color=39FF14&center=true&vCenter=true&width=640&lines=%3E+Building+cross-platform+apps+with+Flutter_;%3E+Shipping+web+apps+with+React+%2B+TypeScript_;%3E+Talking+to+hardware+over+MQTT_;%3E+Always+building+the+next+thing_" alt="typing" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sajalchandaiya&label=Profile%20views&color=2575fc&style=flat" alt="profile views" />
-  <img src="https://img.shields.io/github/followers/sajalchandaiya?label=Followers&style=flat&color=6a11cb" alt="followers" />
+  <a href="https://www.linkedin.com/in/sajal0206/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0d1117?style=for-the-badge&logo=linkedin&logoColor=00F5FF&labelColor=0d1117&color=00F5FF" /></a>
+  <a href="https://github.com/sajalchandaiya?tab=repositories"><img src="https://img.shields.io/badge/Repos-39+-0d1117?style=for-the-badge&logo=github&logoColor=39FF14&labelColor=0d1117&color=39FF14" /></a>
+  <img src="https://komarev.com/ghpvc/?username=sajalchandaiya&label=VIEWS&color=FF2FD6&style=for-the-badge" />
 </p>
-
----
-
-### 👨‍💻 About me
-
-- 📱 I build **cross-platform mobile apps** with **Flutter & Dart**: smart-home, agro-tech, healthcare and hardware dashboards
-- 🌐 I ship **websites and web apps** with **React, Next.js & TypeScript** for brands and startups
-- 🔌 I love **IoT**: MQTT messaging, OTA update dashboards, geofencing and device testing apps
-- 🐍 I write **backends** with **Django** and **Node.js**
-- 🌱 Always learning, always building something new
-
----
-
-### 🛠️ Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,react,nextjs,ts,js,html,css,tailwind&perline=9" />
-  <br/><br/>
-  <img src="https://skillicons.dev/icons?i=python,django,nodejs,firebase,mongodb,mysql,cpp,arduino,raspberrypi&perline=9" />
-  <br/><br/>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,figma,linux,vercel&perline=9" />
+  <img src="./terminal.svg" width="88%" alt="terminal" />
 </p>
 
----
-
-### 🚀 What I've worked on
-
-| 📱 Mobile (Flutter) | 🌐 Web (React / TS) | 🔌 IoT & Hardware |
-|:---|:---|:---|
-| Funngro App | Salahlo Website | Rashail MQTT |
-| Rashail Agro App | Exam Portal | Mini Smart Home |
-| Doctor Point | Portfolio | OTA Dashboard |
-| GoWild Mobile App | Herbalkalp Website | RSFP Hardware Dashboard |
-| Fan Testing App | Child Dashboard | Geofencing POC |
-
----
-
-### 🔥 GitHub streak
+<h2 align="center">⚡ Tech Arsenal</h2>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=sajalchandaiya&theme=tokyonight&hide_border=true&border_radius=12" />
+  <img src="https://img.shields.io/badge/Flutter-0d1117?style=for-the-badge&logo=flutter&logoColor=00F5FF" />
+  <img src="https://img.shields.io/badge/Dart-0d1117?style=for-the-badge&logo=dart&logoColor=00F5FF" />
+  <img src="https://img.shields.io/badge/React-0d1117?style=for-the-badge&logo=react&logoColor=00F5FF" />
+  <img src="https://img.shields.io/badge/Next.js-0d1117?style=for-the-badge&logo=nextdotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=00F5FF" />
+  <img src="https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=FFD400" />
+  <br/>
+  <img src="https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=FFD400" />
+  <img src="https://img.shields.io/badge/Django-0d1117?style=for-the-badge&logo=django&logoColor=39FF14" />
+  <img src="https://img.shields.io/badge/Node.js-0d1117?style=for-the-badge&logo=nodedotjs&logoColor=39FF14" />
+  <img src="https://img.shields.io/badge/Firebase-0d1117?style=for-the-badge&logo=firebase&logoColor=FFD400" />
+  <img src="https://img.shields.io/badge/MQTT-0d1117?style=for-the-badge&logo=mqtt&logoColor=FF2FD6" />
+  <img src="https://img.shields.io/badge/C++-0d1117?style=for-the-badge&logo=cplusplus&logoColor=FF2FD6" />
+  <br/>
+  <img src="https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=FF2FD6" />
+  <img src="https://img.shields.io/badge/VS_Code-0d1117?style=for-the-badge&logo=visualstudiocode&logoColor=00F5FF" />
+  <img src="https://img.shields.io/badge/Android_Studio-0d1117?style=for-the-badge&logo=androidstudio&logoColor=39FF14" />
+  <img src="https://img.shields.io/badge/Figma-0d1117?style=for-the-badge&logo=figma&logoColor=FF2FD6" />
 </p>
 
----
+<h2 align="center">🚀 Featured Builds</h2>
+
+<table align="center">
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/sajalchandaiya/funngro-app">📱 funngro-app</a></h3>
+      <p>Cross-platform mobile app built with Flutter.</p>
+      <img src="https://img.shields.io/badge/Flutter-0d1117?style=flat-square&logo=flutter&logoColor=00F5FF" />
+      <img src="https://img.shields.io/badge/Dart-0d1117?style=flat-square&logo=dart&logoColor=00F5FF" />
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/sajalchandaiya/rashail-mqtt">🔌 rashail-mqtt</a></h3>
+      <p>MQTT messaging layer connecting IoT devices to apps.</p>
+      <img src="https://img.shields.io/badge/MQTT-0d1117?style=flat-square&logo=mqtt&logoColor=FF2FD6" />
+      <img src="https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&logo=javascript&logoColor=FFD400" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/sajalchandaiya/portfolio">🌐 portfolio</a></h3>
+      <p>My personal portfolio site built with React + Vite.</p>
+      <img src="https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=00F5FF" />
+      <img src="https://img.shields.io/badge/Vite-0d1117?style=flat-square&logo=vite&logoColor=FFD400" />
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/sajalchandaiya/fan-testing-app">🌀 fan-testing-app</a></h3>
+      <p>Flutter app for testing and controlling smart fan hardware.</p>
+      <img src="https://img.shields.io/badge/Flutter-0d1117?style=flat-square&logo=flutter&logoColor=00F5FF" />
+      <img src="https://img.shields.io/badge/IoT-0d1117?style=flat-square&logo=espressif&logoColor=39FF14" />
+    </td>
+  </tr>
+</table>
+
+<p align="center"><sub>+ 30 more private client builds: smart home, agro-tech, healthcare, OTA dashboards & web platforms</sub></p>
+
+<h2 align="center">🔥 Contribution Streak</h2>
 
 <p align="center">
-  <i>⭐ Thanks for stopping by! Feel free to explore my repos.</i>
+  <img src="https://streak-stats.demolab.com?user=sajalchandaiya&background=0D1117&border=39FF14&stroke=30363D&ring=39FF14&fire=FF2FD6&currStreakNum=39FF14&sideNums=00F5FF&currStreakLabel=39FF14&sideLabels=E6EDF3&dates=8B949E&border_radius=12" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2575fc,100:6a11cb&height=120&section=footer" width="100%"/>
+<h2 align="center">🐍 Snake Eating My Contributions</h2>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/sajalchandaiya/sajalchandaiya/output/github-snake-dark.svg" alt="snake" />
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0a2e1a,100:000000&height=120&section=footer" width="100%"/>
