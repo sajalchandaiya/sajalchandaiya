@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="720" height="300" viewBox="0 0 720 300">
+  <style>
+    .bg{fill:#0a0e14}
+    .bar{fill:#11161f}
+    .t{font-family:'Fira Code','JetBrains Mono',Consolas,monospace;font-size:15px}
+    .p{fill:#39ff14}
+    .c{fill:#00f5ff}
+    .w{fill:#e6edf3}
+    .m{fill:#8b949e}
+    .y{fill:#ffd400}
+    .k{fill:#ff2fd6}
+    .l{opacity:0;animation:show .01s forwards}
+    @keyframes show{to{opacity:1}}
+    .cur{animation:blink 1s step-end infinite}
+    @keyframes blink{50%{opacity:0}}
+    .glow{filter:drop-shadow(0 0 4px #39ff14)}
+  </style>
+  <rect class="bg" width="720" height="300" rx="12"/>
+  <rect width="719" height="299" x=".5" y=".5" rx="12" fill="none" stroke="#39ff14" stroke-opacity=".45"/>
+  <path class="bar" d="M12 0h696a12 12 0 0 1 12 12v22H0V12A12 12 0 0 1 12 0z"/>
+  <circle cx="22" cy="17" r="6" fill="#ff5f56"/>
+  <circle cx="42" cy="17" r="6" fill="#ffbd2e"/>
+  <circle cx="62" cy="17" r="6" fill="#27c93f"/>
+  <text x="360" y="22" text-anchor="middle" class="t m" font-size="13">sajal@github: ~</text>
+
+  <g class="t">
+    <text x="24" y="66" class="l" style="animation-delay:.3s"><tspan class="p glow">➜</tspan><tspan class="c"> ~ </tspan><tspan class="w">whoami</tspan></text>
+    <text x="24" y="90" class="l y" style="animation-delay:.9s">Sajal Chandaiya</text>
+
+    <text x="24" y="122" class="l" style="animation-delay:1.5s"><tspan class="p glow">➜</tspan><tspan class="c"> ~ </tspan><tspan class="w">cat role.txt</tspan></text>
+    <text x="24" y="146" class="l w" style="animation-delay:2.1s">Full-Stack · Flutter · IoT Developer</text>
+
+    <text x="24" y="178" class="l" style="animation-delay:2.7s"><tspan class="p glow">➜</tspan><tspan class="c"> ~ </tspan><tspan class="w">ls ./skills</tspan></text>
+    <text x="24" y="202" class="l" style="animation-delay:3.3s"><tspan class="k">mobile/</tspan><tspan class="m">  Flutter Dart   </tspan><tspan class="k" x="340">web/</tspan><tspan class="m">  React Next.js TS</tspan></text>
+    <text x="24" y="224" class="l" style="animation-delay:3.6s"><tspan class="k">backend/</tspan><tspan class="m"> Django Node.js  </tspan><tspan class="k" x="340">iot/</tspan><tspan class="m">  MQTT OTA Devices</tspan></text>
+
+    <text x="24" y="256" class="l" style="animation-delay:4.2s"><tspan class="p glow">➜</tspan><tspan class="c"> ~ </tspan><tspan class="w">./build --next-big-thing</tspan><tspan class="p cur"> █</tspan></text>
+  </g>
+</svg>
