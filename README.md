@@ -47,19 +47,10 @@
 
 ---
 
-### 📊 GitHub stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sajalchandaiya&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true&border_radius=12" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sajalchandaiya&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&border_radius=12" />
-</p>
+### 🔥 GitHub streak
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=sajalchandaiya&theme=tokyonight&hide_border=true&border_radius=12" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sajalchandaiya&theme=tokyo-night&hide_border=true&radius=12&area=true" />
 </p>
 
 ---
